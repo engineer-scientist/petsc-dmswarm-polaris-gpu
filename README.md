@@ -1,6 +1,5 @@
 # ALCF Polaris GPU Benchmark Report: PETSc `DMSwarm` (`ex14`)
 
-**Author:** Sarthak Sharma (SUNY University at Buffalo) | **Advisor:** Prof. Matthew G. Knepley  
 **Allocation:** ALCF Director's Discretionary `DD_plasma_physics`  
 **System:** ALCF Polaris (`AMD EPYC 7543P Milan` + `4x NVIDIA A100-SXM4-40GB` per node, Cray MPICH 9.1.0, CUDA 13.0)  
 **PETSc Branch:** `jpusztay/feature-swarm-device` (commit `96fc74a126`, `-O3 --with-cuda=1 --with-cuda-arch=80 --with-debugging=0`)
