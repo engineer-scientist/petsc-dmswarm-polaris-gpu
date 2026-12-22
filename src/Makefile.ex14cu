@@ -3,12 +3,6 @@ PETSC_ARCH ?= arch-polaris-cuda-opt
 include ${PETSC_DIR}/lib/petsc/conf/variables
 include ${PETSC_DIR}/lib/petsc/conf/rules
 
-all: ex14_serial ex14cu
-
-ex14_serial: ex14_serial.o
-	-${CLINKER} -o ex14_serial ex14_serial.o ${PETSC_DM_LIB}
-	${RM} ex14_serial.o
-
 ex14cu: ex14cu.o
 	-${CLINKER} -o ex14cu ex14cu.o ${PETSC_DM_LIB}
 	${RM} ex14cu.o
