@@ -1,0 +1,58 @@
+[0]PETSC ERROR: --------------------- Error Message --------------------------------------------------------------
+[0]PETSC ERROR: PETSc has generated inconsistent data
+[0]PETSC ERROR: Step 3: 10 of 2359296 particles were lost in the migration
+[0]PETSC ERROR: See https://petsc.org/release/faq/ for trouble shooting.
+[0]PETSC ERROR: PETSc Development Git Revision: 96fc74a1267778e4cc5f45adabf78a854ca077bd Git Date: 2026-10-13 14:28:33 -0400
+[0]PETSC ERROR: ./ex14cu with 4 MPI process(es) and PETSC_ARCH arch-polaris-cuda-opt on x3105c0s37b1n0 by sarthaksharma Sun Dec 20 23:45:33 2026
+[0]PETSC ERROR: Configure options: --with-cc=cc --with-cxx=CC --with-fc=0 --with-cuda=1 --with-cuda-arch=80 --with-debugging=0 COPTFLAGS=-O3 CXXOPTFLAGS=-O3 CUDAOPTFLAGS=-O3 --with-mpiexec=mpiexec
+[0]PETSC ERROR: #1 main() at ex14cu.cu:207
+[0]PETSC ERROR: PETSc Option Table entries:
+[0]PETSC ERROR: -dm_plex_box_faces 512,512 (source: command line)
+[0]PETSC ERROR: -dm_plex_dim 2 (source: command line)
+[0]PETSC ERROR: -dm_plex_hash_location 1 (source: command line)
+[0]PETSC ERROR: -dm_plex_simplex 0 (source: command line)
+[0]PETSC ERROR: -dm_swarm_backend host (source: command line)
+[0]PETSC ERROR: -dt 0.005 (source: command line)
+[0]PETSC ERROR: -log_view (source: command line)
+[0]PETSC ERROR: -nsteps 20 (source: command line)
+[0]PETSC ERROR: -petscpartitioner_type simple (source: command line)
+[0]PETSC ERROR: ----------------End of Error Message -------send entire error message to petsc-maint@mcs.anl.gov----------
+MPICH ERROR [Rank 0] [job id 0e2c08bd-a013-42d2-8dd2-04f3bb2659c6] [Sun Dec 20 23:45:42 2026] [x3105c0s37b1n0] - Abort(77) (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 77) - process 0
+
+aborting job:
+application called MPI_Abort(MPI_COMM_WORLD, 77) - process 0
+x3105c0s37b1n0.hsn.cm.polaris.alcf.anl.gov: rank 0 exited with code 255
+[1]PETSC ERROR: ------------------------------------------------------------------------
+[1]PETSC ERROR: Caught signal number 15 Terminate: Some process (or the batch system) has told this process to end
+[1]PETSC ERROR: Try option -start_in_debugger or -on_error_attach_debugger
+[1]PETSC ERROR: or see https://petsc.org/release/faq/#valgrind and https://petsc.org/release/faq/
+[1]PETSC ERROR: or try https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html on NVIDIA CUDA systems to find memory corruption errors
+[1]PETSC ERROR: configure using --with-debugging=yes, recompile, link, and run 
+[1]PETSC ERROR: to get more information on the crash.
+MPICH ERROR [Rank 1] [job id 0e2c08bd-a013-42d2-8dd2-04f3bb2659c6] [Sun Dec 20 23:45:44 2026] [x3105c0s37b1n0] - Abort(59) (rank 1 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 59) - process 1
+
+aborting job:
+application called MPI_Abort(MPI_COMM_WORLD, 59) - process 1
+x3105c0s37b1n0.hsn.cm.polaris.alcf.anl.gov: rank 1 exited with code 15
+[2]PETSC ERROR: ------------------------------------------------------------------------
+[2]PETSC ERROR: Caught signal number 15 Terminate: Some process (or the batch system) has told this process to end
+[2]PETSC ERROR: Try option -start_in_debugger or -on_error_attach_debugger
+[2]PETSC ERROR: or see https://petsc.org/release/faq/#valgrind and https://petsc.org/release/faq/
+[2]PETSC ERROR: or try https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html on NVIDIA CUDA systems to find memory corruption errors
+[2]PETSC ERROR: configure using --with-debugging=yes, recompile, link, and run 
+[2]PETSC ERROR: to get more information on the crash.
+MPICH ERROR [Rank 2] [job id 0e2c08bd-a013-42d2-8dd2-04f3bb2659c6] [Sun Dec 20 23:45:45 2026] [x3105c0s37b1n0] - Abort(59) (rank 2 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 59) - process 2
+
+aborting job:
+application called MPI_Abort(MPI_COMM_WORLD, 59) - process 2
+[3]PETSC ERROR: ------------------------------------------------------------------------
+[3]PETSC ERROR: Caught signal number 15 Terminate: Some process (or the batch system) has told this process to end
+[3]PETSC ERROR: Try option -start_in_debugger or -on_error_attach_debugger
+[3]PETSC ERROR: or see https://petsc.org/release/faq/#valgrind and https://petsc.org/release/faq/
+[3]PETSC ERROR: or try https://docs.nvidia.com/compute-sanitizer/ComputeSanitizer/index.html on NVIDIA CUDA systems to find memory corruption errors
+[3]PETSC ERROR: configure using --with-debugging=yes, recompile, link, and run 
+[3]PETSC ERROR: to get more information on the crash.
+MPICH ERROR [Rank 3] [job id 0e2c08bd-a013-42d2-8dd2-04f3bb2659c6] [Sun Dec 20 23:45:46 2026] [x3105c0s37b1n0] - Abort(59) (rank 3 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 59) - process 3
+
+aborting job:
+application called MPI_Abort(MPI_COMM_WORLD, 59) - process 3

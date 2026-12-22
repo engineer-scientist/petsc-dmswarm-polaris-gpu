@@ -1,0 +1,1429 @@
+
+Lmod is automatically replacing "nvidia/25.9" with "gcc-native/14".
+
+
+Due to MODULEPATH changes, the following have been reloaded:
+  1) cray-libsci/26.03.0     2) cray-mpich/9.1.0
+
+Cloning into 'petsc-swarm-device'...
+Updating files:   9% (1113/11442)Updating files:  10% (1145/11442)Updating files:  11% (1259/11442)Updating files:  12% (1374/11442)Updating files:  13% (1488/11442)Updating files:  14% (1602/11442)Updating files:  15% (1717/11442)Updating files:  16% (1831/11442)Updating files:  17% (1946/11442)Updating files:  18% (2060/11442)Updating files:  18% (2173/11442)Updating files:  19% (2174/11442)Updating files:  20% (2289/11442)Updating files:  21% (2403/11442)Updating files:  22% (2518/11442)Updating files:  23% (2632/11442)Updating files:  24% (2747/11442)Updating files:  25% (2861/11442)Updating files:  26% (2975/11442)Updating files:  27% (3090/11442)Updating files:  28% (3204/11442)Updating files:  29% (3319/11442)Updating files:  29% (3354/11442)Updating files:  30% (3433/11442)Updating files:  31% (3548/11442)Updating files:  32% (3662/11442)Updating files:  33% (3776/11442)Updating files:  34% (3891/11442)Updating files:  35% (4005/11442)Updating files:  36% (4120/11442)Updating files:  37% (4234/11442)Updating files:  38% (4348/11442)Updating files:  38% (4453/11442)Updating files:  39% (4463/11442)Updating files:  40% (4577/11442)Updating files:  41% (4692/11442)Updating files:  42% (4806/11442)Updating files:  43% (4921/11442)Updating files:  44% (5035/11442)Updating files:  45% (5149/11442)Updating files:  46% (5264/11442)Updating files:  47% (5378/11442)Updating files:  48% (5493/11442)Updating files:  48% (5510/11442)Updating files:  49% (5607/11442)Updating files:  50% (5721/11442)Updating files:  51% (5836/11442)Updating files:  52% (5950/11442)Updating files:  53% (6065/11442)Updating files:  54% (6179/11442)Updating files:  55% (6294/11442)Updating files:  56% (6408/11442)Updating files:  57% (6522/11442)Updating files:  57% (6549/11442)Updating files:  58% (6637/11442)Updating files:  59% (6751/11442)Updating files:  60% (6866/11442)Updating files:  61% (6980/11442)Updating files:  62% (7095/11442)Updating files:  63% (7209/11442)Updating files:  64% (7323/11442)Updating files:  65% (7438/11442)Updating files:  66% (7552/11442)Updating files:  66% (7660/11442)Updating files:  67% (7667/11442)Updating files:  68% (7781/11442)Updating files:  69% (7895/11442)Updating files:  70% (8010/11442)Updating files:  71% (8124/11442)Updating files:  72% (8239/11442)Updating files:  73% (8353/11442)Updating files:  74% (8468/11442)Updating files:  75% (8582/11442)Updating files:  76% (8696/11442)Updating files:  76% (8805/11442)Updating files:  77% (8811/11442)Updating files:  78% (8925/11442)Updating files:  79% (9040/11442)Updating files:  80% (9154/11442)Updating files:  81% (9269/11442)Updating files:  82% (9383/11442)Updating files:  83% (9497/11442)Updating files:  84% (9612/11442)Updating files:  85% (9726/11442)Updating files:  86% (9841/11442)Updating files:  86% (9934/11442)Updating files:  87% (9955/11442)Updating files:  88% (10069/11442)Updating files:  89% (10184/11442)Updating files:  90% (10298/11442)Updating files:  91% (10413/11442)Updating files:  92% (10527/11442)Updating files:  93% (10642/11442)Updating files:  94% (10756/11442)Updating files:  95% (10870/11442)Updating files:  96% (10985/11442)Updating files:  96% (11083/11442)Updating files:  97% (11099/11442)Updating files:  98% (11214/11442)Updating files:  99% (11328/11442)Updating files: 100% (11442/11442)Updating files: 100% (11442/11442), done.
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+The version of PETSc you are using is out-of-date, we recommend updating to the new release
+ Available Version: 3.26.2   Installed Version: 3.26.0rc0
+https://petsc.org/release/download/
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+=============================================================================================
+                         Configuring PETSc to compile on your system
+=============================================================================================
+Compilers:
+  C Compiler:  cc  -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3 
+    Version: gcc-14 (SUSE Linux) 14.3.0
+  CUDA Compiler:  nvcc  -ccbin CC -std=c++20 -Xcompiler -fPIC -Xcompiler -fvisibility=hidden -O3 -gencode arch=compute_80,code=sm_80 
+    Version: Cuda compilation tools, release 13.0, V13.0.48
+  C++ Compiler:  CC  -Wall -Wwrite-strings -Wno-strict-aliasing -Wno-unknown-pragmas -Wno-psabi -Wno-lto-type-mismatch -fstack-protector -fvisibility=hidden -O3  -std=gnu++20 -fPIC 
+    Version: g++-14 (SUSE Linux) 14.3.0
+Linkers:
+  Shared linker:   cc  -shared  -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3
+  Dynamic linker:   cc  -shared  -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3
+  Libraries linked against:   -lquadmath 
+Intel instruction sets found on CPU:
+  AVX2
+Intel instruction sets utilizable by compiler:
+  AVX2
+Intel instruction sets utilizable by compiler:
+  AVX2
+Python:
+  Executable: /usr/bin/python3
+BlasLapack:
+  Unknown if this uses OpenMP (try export OMP_NUM_THREADS=<1-4> yourprogram -log_view) 
+  uses 4 byte integers
+MPI:
+  Version:    4
+  mpiexec: /opt/cray/pals/1.8/bin/mpiexec
+  Implementation: mpich4
+  MPI C++ include paths: -I/opt/cray/pe/mpich/9.1.0/ofi/gnu/12.3/include 
+  MPI C++ libraries: -L/opt/cray/pe/mpich/9.1.0/ofi/gnu/12.3/lib -L/opt/cray/pe/mpich/9.1.0/gtl/lib  -lmpi_gnu -lmpi_gtl_cuda 
+  MPICH_NUMVERSION: 40300001
+CUDA:
+  Version:    13.0
+  Includes:   -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/include
+  Libraries:  -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64/stubs -lcudart -lnvtx3interop -lcufft -lcublas -lcusparse -lcusolver -lcurand -lcuda -lnvidia-ml
+  CUDA SM 80
+  CUDA underlying compiler: CUDA_CXX=CC
+  CUDA underlying compiler flags: CUDA_CXXFLAGS=-Wall -Wwrite-strings -Wno-strict-aliasing -Wno-unknown-pragmas -Wno-psabi -Wno-lto-type-mismatch -fstack-protector -fvisibility=hidden
+  CUDA underlying linker libraries: CUDA_CXXLIBS=
+X:
+  Libraries:  -lX11
+pthread:
+Bison:
+  Version:    3.0
+  Executable: /usr/bin/bison
+PETSc:
+  Language used to compile PETSc: C
+  Language used to compile PetscDevice: Cxx
+  PETSC_ARCH: arch-polaris-cuda-opt
+  PETSC_DIR: /home/sarthaksharma/antigravity/petsc-swarm-device
+  Prefix: <inplace installation>
+  Scalar type: real
+  Precision: double
+  Support for __float128
+  Integer size: 4 bytes
+  DMSwarm pid size: 8 bytes (long long)
+  Single library: yes
+  Shared libraries: yes
+  Memory alignment from malloc(): 16 bytes
+  Using GNU make: /usr/bin/make
+xxx=======================================================================================xxx
+ Configure stage complete. Now build PETSc libraries with:
+   make PETSC_DIR=/home/sarthaksharma/antigravity/petsc-swarm-device PETSC_ARCH=arch-polaris-cuda-opt all
+xxx=======================================================================================xxx
+/usr/bin/python3 ./config/gmakegen.py --petsc-arch=arch-polaris-cuda-opt
+==========================================
+ 
+See documentation/faq.html and documentation/bugreporting.html
+for help with installation problems. Please send EVERYTHING
+printed out below when reporting problems. Please check the
+mailing list archives and consider subscribing.
+ 
+  https://petsc.org/release/community/mailing/
+ 
+==========================================
+Starting make run on polaris-login-04 at Sun, 20 Dec 2026 21:40:37 +0000
+Machine characteristics: Linux polaris-login-04 6.4.0-150700.53.97-default #1 SMP PREEMPT_DYNAMIC Tue Dec 1 03:15:09 UTC 2026 (2bc2186) x86_64 x86_64 x86_64 GNU/Linux
+-----------------------------------------
+Using PETSc directory: /home/sarthaksharma/antigravity/petsc-swarm-device
+Using PETSc arch: arch-polaris-cuda-opt
+-----------------------------------------
+PETSC_VERSION_RELEASE    0
+PETSC_VERSION_MAJOR      3
+PETSC_VERSION_MINOR      25
+PETSC_VERSION_SUBMINOR   4
+PETSC_VERSION_DATE       "unknown"
+PETSC_VERSION_GIT        "unknown"
+PETSC_VERSION_DATE_GIT   "unknown"
+-----------------------------------------
+Using configure Options: --with-cc=cc --with-cxx=CC --with-fc=0 --with-cuda=1 --with-cuda-arch=80 --with-debugging=0 COPTFLAGS=-O3 CXXOPTFLAGS=-O3 CUDAOPTFLAGS=-O3 --with-mpiexec=mpiexec
+Using configuration flags:
+#define PETSC_ARCH "arch-polaris-cuda-opt"
+#define PETSC_ATTRIBUTEALIGNED(size) __attribute((aligned(size)))
+#define PETSC_BLASLAPACK_UNDERSCORE 1
+#define PETSC_CLANGUAGE_C 1
+#define PETSC_CXX_RESTRICT __restrict
+#define PETSC_DEPRECATED_ENUM_BASE(string_literal_why) __attribute__((deprecated(string_literal_why)))
+#define PETSC_DEPRECATED_FUNCTION_BASE(string_literal_why) __attribute__((deprecated(string_literal_why)))
+#define PETSC_DEPRECATED_MACRO_BASE(string_literal_why) PETSC_DEPRECATED_MACRO_BASE_(GCC warning string_literal_why)
+#define PETSC_DEPRECATED_MACRO_BASE_(why) _Pragma(#why)
+#define PETSC_DEPRECATED_OBJECT_BASE(string_literal_why) __attribute__((deprecated(string_literal_why)))
+#define PETSC_DEPRECATED_TYPEDEF_BASE(string_literal_why) __attribute__((deprecated(string_literal_why)))
+#define PETSC_DEVICELANGUAGE_CXX 1
+#define PETSC_DIR "/home/sarthaksharma/antigravity/petsc-swarm-device"
+#define PETSC_DIR_SEPARATOR '/'
+#define PETSC_DMSWARM_PID_SIZE 8
+#define PETSC_FUNCTION_NAME_C __func__
+#define PETSC_FUNCTION_NAME_CXX __func__
+#define PETSC_HAVE_ACCESS 1
+#define PETSC_HAVE_ATOLL 1
+#define PETSC_HAVE_ATTRIBUTEALIGNED 1
+#define PETSC_HAVE_BUILTIN_EXPECT 1
+#define PETSC_HAVE_BZERO 1
+#define PETSC_HAVE_C99_COMPLEX 1
+#define PETSC_HAVE_CLOCK 1
+#define PETSC_HAVE_CUDA 1
+#define PETSC_HAVE_CUDA_DIALECT_CXX11 1
+#define PETSC_HAVE_CUDA_DIALECT_CXX14 1
+#define PETSC_HAVE_CUDA_DIALECT_CXX17 1
+#define PETSC_HAVE_CUDA_DIALECT_CXX20 1
+#define PETSC_HAVE_CUDA_VERSION_11PLUS 1
+#define PETSC_HAVE_CUDA_VERSION_12_2PLUS 1
+#define PETSC_HAVE_CUPM 1
+#define PETSC_HAVE_CXX 1
+#define PETSC_HAVE_CXXABI_H 1
+#define PETSC_HAVE_CXX_ATOMIC 1
+#define PETSC_HAVE_CXX_COMPLEX 1
+#define PETSC_HAVE_CXX_COMPLEX_FIX 1
+#define PETSC_HAVE_CXX_DIALECT_CXX11 1
+#define PETSC_HAVE_CXX_DIALECT_CXX14 1
+#define PETSC_HAVE_CXX_DIALECT_CXX17 1
+#define PETSC_HAVE_CXX_DIALECT_CXX20 1
+#define PETSC_HAVE_DEVICE 1
+#define PETSC_HAVE_DLADDR 1
+#define PETSC_HAVE_DLCLOSE 1
+#define PETSC_HAVE_DLERROR 1
+#define PETSC_HAVE_DLFCN_H 1
+#define PETSC_HAVE_DLOPEN 1
+#define PETSC_HAVE_DLSYM 1
+#define PETSC_HAVE_DOUBLE_ALIGN_MALLOC 1
+#define PETSC_HAVE_DRAND48 1
+#define PETSC_HAVE_DYNAMIC_LIBRARIES 1
+#define PETSC_HAVE_ERF 1
+#define PETSC_HAVE_EXECUTABLE_EXPORT 1
+#define PETSC_HAVE_FCNTL_H 1
+#define PETSC_HAVE_FENV_H 1
+#define PETSC_HAVE_FE_VALUES 1
+#define PETSC_HAVE_FLOAT_H 1
+#define PETSC_HAVE_FORK 1
+#define PETSC_HAVE_GETCWD 1
+#define PETSC_HAVE_GETDOMAINNAME 1
+#define PETSC_HAVE_GETHOSTBYNAME 1
+#define PETSC_HAVE_GETHOSTNAME 1
+#define PETSC_HAVE_GETPAGESIZE 1
+#define PETSC_HAVE_GETRUSAGE 1
+#define PETSC_HAVE_IMMINTRIN_H 1
+#define PETSC_HAVE_INTTYPES_H 1
+#define PETSC_HAVE_ISINF 1
+#define PETSC_HAVE_ISNAN 1
+#define PETSC_HAVE_ISNORMAL 1
+#define PETSC_HAVE_LGAMMA 1
+#define PETSC_HAVE_LINUX 1
+#define PETSC_HAVE_LOG2 1
+#define PETSC_HAVE_LSEEK 1
+#define PETSC_HAVE_MALLOC_H 1
+#define PETSC_HAVE_MEMMOVE 1
+#define PETSC_HAVE_MKSTEMP 1
+#define PETSC_HAVE_MPICH 1
+#define PETSC_HAVE_MPIIO 1
+#define PETSC_HAVE_MPIX_THREADCOMM 1
+#define PETSC_HAVE_MPI_COMBINER_CONTIGUOUS 1
+#define PETSC_HAVE_MPI_COMBINER_DUP 1
+#define PETSC_HAVE_MPI_COMBINER_NAMED 1
+#define PETSC_HAVE_MPI_COUNT 1
+#define PETSC_HAVE_MPI_FEATURE_DYNAMIC_WINDOW 1
+#define PETSC_HAVE_MPI_GET_ACCUMULATE 1
+#define PETSC_HAVE_MPI_GET_LIBRARY_VERSION 1
+#define PETSC_HAVE_MPI_INIT_THREAD 1
+#define PETSC_HAVE_MPI_INT64_T 1
+#define PETSC_HAVE_MPI_LARGE_COUNT 1
+#define PETSC_HAVE_MPI_LONG_DOUBLE 1
+#define PETSC_HAVE_MPI_NEIGHBORHOOD_COLLECTIVES 1
+#define PETSC_HAVE_MPI_NONBLOCKING_COLLECTIVES 1
+#define PETSC_HAVE_MPI_ONE_SIDED 1
+#define PETSC_HAVE_MPI_PERSISTENT_NEIGHBORHOOD_COLLECTIVES 1
+#define PETSC_HAVE_MPI_PROCESS_SHARED_MEMORY 1
+#define PETSC_HAVE_MPI_REDUCE_LOCAL 1
+#define PETSC_HAVE_MPI_REDUCE_SCATTER_BLOCK 1
+#define PETSC_HAVE_MPI_RGET 1
+#define PETSC_HAVE_MPI_WIN_CREATE 1
+#define PETSC_HAVE_NANOSLEEP 1
+#define PETSC_HAVE_NETDB_H 1
+#define PETSC_HAVE_NETINET_IN_H 1
+#define PETSC_HAVE_NO_FINITE_MATH_ONLY 1
+#define PETSC_HAVE_PACKAGES ":blaslapack:cuda:mathlib:mpi:pthread:x11:"
+#define PETSC_HAVE_POPEN 1
+#define PETSC_HAVE_POSIX_MEMALIGN 1
+#define PETSC_HAVE_PTHREAD 1
+#define PETSC_HAVE_PTHREAD_MUTEX 1
+#define PETSC_HAVE_PWD_H 1
+#define PETSC_HAVE_RAND 1
+#define PETSC_HAVE_READLINK 1
+#define PETSC_HAVE_REALPATH 1
+#define PETSC_HAVE_REAL___FLOAT128 1
+#define PETSC_HAVE_RTLD_DEFAULT 1
+#define PETSC_HAVE_RTLD_GLOBAL 1
+#define PETSC_HAVE_RTLD_LAZY 1
+#define PETSC_HAVE_RTLD_LOCAL 1
+#define PETSC_HAVE_RTLD_NOLOAD 1
+#define PETSC_HAVE_RTLD_NOW 1
+#define PETSC_HAVE_SETJMP_H 1
+#define PETSC_HAVE_SHMGET 1
+#define PETSC_HAVE_SLEEP 1
+#define PETSC_HAVE_SNPRINTF 1
+#define PETSC_HAVE_SOCKET 1
+#define PETSC_HAVE_SO_REUSEADDR 1
+#define PETSC_HAVE_STDATOMIC_H 1
+#define PETSC_HAVE_STDINT_H 1
+#define PETSC_HAVE_STRCASECMP 1
+#define PETSC_HAVE_STRINGS_H 1
+#define PETSC_HAVE_STRUCT_SIGACTION 1
+#define PETSC_HAVE_SYS_PARAM_H 1
+#define PETSC_HAVE_SYS_PROCFS_H 1
+#define PETSC_HAVE_SYS_RESOURCE_H 1
+#define PETSC_HAVE_SYS_SOCKET_H 1
+#define PETSC_HAVE_SYS_TIMES_H 1
+#define PETSC_HAVE_SYS_TIME_H 1
+#define PETSC_HAVE_SYS_TYPES_H 1
+#define PETSC_HAVE_SYS_UTSNAME_H 1
+#define PETSC_HAVE_SYS_WAIT_H 1
+#define PETSC_HAVE_TAU_PERFSTUBS 1
+#define PETSC_HAVE_TGAMMA 1
+#define PETSC_HAVE_TIME 1
+#define PETSC_HAVE_TIME_H 1
+#define PETSC_HAVE_UNAME 1
+#define PETSC_HAVE_UNISTD_H 1
+#define PETSC_HAVE_USLEEP 1
+#define PETSC_HAVE_VA_COPY 1
+#define PETSC_HAVE_VSNPRINTF 1
+#define PETSC_HAVE_X 1
+#define PETSC_HAVE_XMMINTRIN_H 1
+#define PETSC_INTPTR_T intptr_t
+#define PETSC_INTPTR_T_FMT "#" PRIxPTR
+#define PETSC_IS_COLORING_MAX USHRT_MAX
+#define PETSC_IS_COLORING_VALUE_TYPE short
+#define PETSC_IS_COLORING_VALUE_TYPE_F integer2
+#define PETSC_LEVEL1_DCACHE_LINESIZE 64
+#define PETSC_LIB_DIR "/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/lib"
+#define PETSC_LIB_NAME_SUFFIX ""
+#define PETSC_MAX_PATH_LEN 4096
+#define PETSC_MEMALIGN 16
+#define PETSC_MPICC_SHOW "Unavailable"
+#define PETSC_MPIU_IS_COLORING_VALUE_TYPE MPI_UNSIGNED_SHORT
+#define PETSC_OMAKE "/usr/bin/make --no-print-directory"
+#define PETSC_PKG_CUDA_MIN_ARCH 80
+#define PETSC_PKG_MPICH_NUMVERSION 40300001
+#define PETSC_PREFETCH_HINT_NTA _MM_HINT_NTA
+#define PETSC_PREFETCH_HINT_T0 _MM_HINT_T0
+#define PETSC_PREFETCH_HINT_T1 _MM_HINT_T1
+#define PETSC_PREFETCH_HINT_T2 _MM_HINT_T2
+#define PETSC_PYTHON_EXE "/usr/bin/python3"
+#define PETSC_Prefetch(a,b,c) _mm_prefetch((const char*)(a),(c))
+#define PETSC_REPLACE_DIR_SEPARATOR '\\'
+#define PETSC_SIGNAL_CAST  
+#define PETSC_SIZEOF_INT 4
+#define PETSC_SIZEOF_LONG 8
+#define PETSC_SIZEOF_LONG_LONG 8
+#define PETSC_SIZEOF_SIZE_T 8
+#define PETSC_SIZEOF_VOID_P 8
+#define PETSC_SLSUFFIX "so"
+#define PETSC_UINTPTR_T uintptr_t
+#define PETSC_UINTPTR_T_FMT "#" PRIxPTR
+#define PETSC_UNUSED __attribute((unused))
+#define PETSC_USE_AVX512_KERNELS 1
+#define PETSC_USE_CTABLE 1
+#define PETSC_USE_DEBUGGER "gdb"
+#define PETSC_USE_DMLANDAU_2D 1
+#define PETSC_USE_DMSWARM_PID_LONG_LONG 1
+#define PETSC_USE_INFO 1
+#define PETSC_USE_ISATTY 1
+#define PETSC_USE_LOG 1
+#define PETSC_USE_MALLOC_COALESCED 1
+#define PETSC_USE_PROC_FOR_SIZE 1
+#define PETSC_USE_REAL_DOUBLE 1
+#define PETSC_USE_SHARED_LIBRARIES 1
+#define PETSC_USE_SINGLE_LIBRARY 1
+#define PETSC_USE_SOCKET_VIEWER 1
+#define PETSC_USE_VISIBILITY_C 1
+#define PETSC_USE_VISIBILITY_CXX 1
+#define PETSC_USING_64BIT_PTR 1
+#define PETSC_VERSION_BRANCH_GIT "jpusztay/feature-swarm-device"
+#define PETSC_VERSION_DATE_GIT "2026-10-13 14:28:33 -0400"
+#define PETSC_VERSION_GIT "96fc74a1267778e4cc5f45adabf78a854ca077bd"
+#define PETSC__BSD_SOURCE 1
+#define PETSC__DEFAULT_SOURCE 1
+#define PETSC__GNU_SOURCE 1
+-----------------------------------------
+Using C compile: cc -o gmakeinfo -c -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3  
+mpicc -show: Unavailable
+C compiler version: gcc-14 (SUSE Linux) 14.3.0
+Using C++ compile: CC -o gmakeinfo -c -Wall -Wwrite-strings -Wno-strict-aliasing -Wno-unknown-pragmas -Wno-psabi -Wno-lto-type-mismatch -fstack-protector -fvisibility=hidden -O3  -std=gnu++20 -fPIC  -I/home/sarthaksharma/antigravity/petsc-swarm-device/include -I/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/include   
+mpicxx -show: Unavailable
+C++ compiler version: g++-14 (SUSE Linux) 14.3.0
+Using CUDA compile: nvcc -o gmakeinfo -c -I/opt/cray/pe/mpich/9.1.0/ofi/gnu/12.3/include  -ccbin CC -std=c++20 -Xcompiler -fPIC -Xcompiler -fvisibility=hidden -O3 -gencode arch=compute_80,code=sm_80      --compiler-options="-I/home/sarthaksharma/antigravity/petsc-swarm-device/include -I/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/include   "
+-----------------------------------------
+Using C/C++ linker: cc
+Using C/C++ flags: -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3
+-----------------------------------------
+Using system modules: libfabric/2.3.1:craype-network-ofi:perftools-base/26.03.0:gcc-native/14:craype/2.7.36:cray-mpich/9.1.0:cray-libsci/26.03.0:cray-pals/1.8.0:cray-libpals/1.8.0:cray-pmi/6.1.17:craype-x86-milan:PrgEnv-gnu/8.7.0:cuda/13.0:craype-accel-nvidia80
+Using mpi.h: # 1 "/opt/cray/pe/mpich/9.1.0/ofi/gnu/12.3/include/mpi.h" 1
+-----------------------------------------
+Using libraries: -Wl,-rpath,/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/lib -L/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/lib -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64/stubs -lpetsc -lcudart -lnvtx3interop -lcufft -lcublas -lcusparse -lcusolver -lcurand -lcuda -lnvidia-ml -lX11 -lstdc++ -lquadmath
+------------------------------------------
+Using mpiexec: /opt/cray/pals/1.8/bin/mpiexec
+------------------------------------------
+Using MAKE: /usr/bin/make
+Default MAKEFLAGS: MAKE_NP:97 MAKE_LOAD:217.60000000000002 MAKEFLAGS: -j12 --jobserver-auth=4,5 --no-print-directory -- PETSC_DIR=/home/sarthaksharma/antigravity/petsc-swarm-device PETSC_ARCH=arch-polaris-cuda-opt
+==========================================
+/usr/bin/make --print-directory -f gmakefile -l217.60000000000002 --output-sync=recurse V= libs
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/host/hostcontext.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/host/hostdevice.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cupmsolverinterface.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/bm/interface/bm.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cupminterface.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cupmblasinterface.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/interface/device.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/bag/bag.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/null/drawnull.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/interface/global_dcontext.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/tikz/tikz.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/drawopenx.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xcolor.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xioerr.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xinit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/ximage.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cupmdevice.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xtext.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/image/drawimage.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/cxx/memory/object_pool.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dcoor.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xtone.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dclear.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dellipse.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dflush.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dmouse.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dpause.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dline.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dpoint.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dmarker.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/drawregall.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/drect.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/draw.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dtext.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/drawreg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dsave.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/impls/x/xops.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/interface/dcontext.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dtri.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/axis.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/interface/memory.o
+        CXX arch-polaris-cuda-opt/obj/src/sys/objects/device/interface/mark_dcontext.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/bars.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/image.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/axisc.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/interface/dviewp.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/lg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/zoom.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/dscatter.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/cmap.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/rand/rand.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/rand48/rand48.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/hists.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/draw/utils/lgc.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/curand/curand.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/rander48/rander48.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/interface/dlregisrand.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/interface/random.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/interface/randreg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/random/interface/randomc.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/python/pythonviewer.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/ascii/vcreatea.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/draw/draw/fdrawv.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/pyvista/pyvistaviewer.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/socket/send.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/string/stringv.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/dupl.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/hdf5/hdf5v.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/dlregispetsc.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/vu/petscvu.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/draw/drawv.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/vtk/vtkv.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/flush.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/viewa.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/viewers.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/ascii/filev.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/viewregall.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/utils/btview.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/glvis/glvis.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/view.o
+         CC arch-polaris-cuda-opt/obj/src/sys/dll/demangle.o
+         CC arch-polaris-cuda-opt/obj/src/sys/dll/dlimpl.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/checkptr.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/errabort.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/impls/binary/binv.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/errstop.o
+         CC arch-polaris-cuda-opt/obj/src/sys/dll/dl.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/pstack.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/errtrace.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/fp.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/adebug.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/signal.o
+         CC arch-polaris-cuda-opt/obj/src/sys/classes/viewer/interface/viewreg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/dll/reg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/fpath.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/fdir.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/fwd.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/ftest.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/grpath.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/ghome.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/rpath.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/smatlab.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/fretrieve.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/mpiuopen.o
+         CC arch-polaris-cuda-opt/obj/src/sys/error/err.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/legacy/loglegacy.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/mprint.o
+         CC arch-polaris-cuda-opt/obj/src/sys/info/verboseinfo.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/trace/logtrace.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/perfstubs/logperfstubs.o
+         CC arch-polaris-cuda-opt/obj/src/sys/fileio/sysio.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/interface/lhreg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/interface/loghandler.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/utils/stack.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/nested/xmlviewer.o
+         CC arch-polaris-cuda-opt/obj/src/sys/memory/mem.o
+         CC arch-polaris-cuda-opt/obj/src/sys/memory/mhbw.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/nested/lognested.o
+         CC arch-polaris-cuda-opt/obj/src/sys/memory/mal.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/state/logstate.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/nvtx/lognvtx.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/destroy.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/device/util/devicereg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/state/logregistry.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/device/util/memory.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/fcallback.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/finit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/plog.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/gcomm.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/gtype.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/gcookie.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/olist.o
+         CC arch-polaris-cuda-opt/obj/src/sys/memory/mtr.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/pgname.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/package.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/garbage.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/inherit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/pname.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/init.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/prefix.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/ptype.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/aoptions.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/state.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/version.o
+         CC arch-polaris-cuda-opt/obj/src/sys/time/cputime.o
+         CC arch-polaris-cuda-opt/obj/src/sys/perfstubs/pstimer.o
+         CC arch-polaris-cuda-opt/obj/src/sys/time/fdate.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/subcomm.o
+         CC arch-polaris-cuda-opt/obj/src/sys/python/pythonsys.o
+         CC arch-polaris-cuda-opt/obj/src/sys/totalview/tv_data_display.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/tagm.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/arch.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/fuser.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/fhost.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mathclose.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/matheq.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/memc.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mathinf.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mathfit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/logging/handler/impls/default/logdefault.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mpitr.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mpishm.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/pbarrier.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/pinit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mpiu.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/psleep.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/pdisplay.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/psplit.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/segbuffer.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mpimesg.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/sortd.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/server.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/mpits.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/sortip.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/options.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/ao/interface/ao.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/str.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/ao/interface/aoreg.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/ao/impls/mapping/aomapping.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/ao/impls/basic/aobasic.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/interface/isreg.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/impls/general/general.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/impls/stride/stride.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/interface/isregall.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/ao/impls/memscalable/aomemscalable.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/impls/block/block.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/sorti.o
+         CC arch-polaris-cuda-opt/obj/src/sys/utils/sortso.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/utils/iscomp.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/utils/isblock.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/allgather/sfallgather.o
+         CC arch-polaris-cuda-opt/obj/src/sys/objects/optionsyaml.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/utils/isdiff.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/alltoall/sfalltoall.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/utils/iscoloring.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/is/interface/index.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/gather/sfgather.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/gatherv/sfgatherv.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/allgatherv/sfallgatherv.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/interface/dlregissf.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/interface/sfregi.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/neighbor/sfneighbor.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/sfmpi.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/sfbasic.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/interface/sftype.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/utils/isio.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/utils/sfcoord.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/window/sfwindow.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/utils/pmap.o
+         CC arch-polaris-cuda-opt/obj/src/vec/pf/impls/constant/const.o
+         CC arch-polaris-cuda-opt/obj/src/vec/pf/impls/string/cstring.o
+         CC arch-polaris-cuda-opt/obj/src/vec/pf/interface/pfall.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/utils/psort.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/utils/sfutils.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/utils/kdtree.o
+         CC arch-polaris-cuda-opt/obj/src/vec/pf/interface/pf.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/section/interface/section.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/commonmpvec.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/vmpicr.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/pvec2.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/utils/isltog.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/bvec3.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/bvec1.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/pbvec.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/vseqcr.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/shared/shvec.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/interface/sf.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/veccreate.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/bvec2.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/dlregisvec.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/vecregall.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/vecreg.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/nest/vecnest.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/pdvec.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/absolute.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/dvec2.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/and.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/andor.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/comb.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/relative.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/or.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/simple.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/interface/dlregistagger.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/impls/cdf.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/interface/taggerregi.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/projection.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/veccreatememtype.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/tagger/interface/tagger.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vecglvis.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vecs.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vecio.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/vector.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vsection.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vecstash.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vscat.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/interface/rvector.o
+      CUDAC arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/curand/curand2.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/sys/classes/random/impls/curand/curand2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/coarsen/impls/mis/mis.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/coarsen/interface/scoarsen.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/coarsen/interface/coarsen.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/coarsen/impls/misk/misk.o
+         CC arch-polaris-cuda-opt/obj/src/vec/vec/utils/vinv.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/degr.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/dsm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/color.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/ido.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/numsrt.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/greedy/greedy.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/setr.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/coarsen/impls/hem/hem.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/jp/jp.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/seq.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/power/power.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/minpack/slo.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/interface/matcoloringregi.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/impls/natural/natural.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/utils/bipartite.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/interface/matcoloring.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/degree.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/fn1wd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/fndsep.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/utils/valid.o
+      CUDAC arch-polaris-cuda-opt/obj/src/sys/memory/cuda/mcudahost.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/sys/memory/cuda/mcudahost.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/fnroot.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/gen1wd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/gennd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/genrcm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/qmdmrg.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/color/utils/weights.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/qmdqt.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/genqmd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/qmdrch.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/qmdupd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/rootls.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/sp1wd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/rcm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/spnd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/sorder.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/spqmd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/spectral.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/wbm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/sprcm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/order/sregis.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/partition/spartition.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/aijperm/mpiaijperm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/aijsell/mpiaijsell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/crl/mcrl.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/partition/impls/hierarchical/hierarchical.o
+         CC arch-polaris-cuda-opt/obj/src/mat/graphops/partition/partition.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpb_aij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpiaijpc.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpimatmatmatmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mmaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpimattransposematmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/adj/mpi/mpiadj.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mumps/mumps.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/fdmpiaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/strumpack/strumpack.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/aijperm/aijperm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/aijsell/aijsell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/bas/basfactor.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpimatmatmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/crl/crl.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/aijfact.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/ij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/bas/spbas.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/fdaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/inode2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpiptap.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/matmatmatmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/matptap.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpiov.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/matrart.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/symtranspose.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/mattransposematmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/mpi/mpb_baij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/aij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/mpi/mmbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/matmatmult.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/mpi/mpiaijbaij.o
+      CUDAC arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/cupm/cuda/vecmpicupm.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/vec/vec/impls/mpi/cupm/cuda/vecmpicupm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/aijbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/inode.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/mpi/baijov.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpiaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact13.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact11.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat1.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baij2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact9.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolv.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/mpi/mpibaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat11.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijfact5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat15.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat14.o
+      CUDAC arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cuda/cupmcontext.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/sys/objects/device/impls/cupm/cuda/cupmcontext.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat6.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran1.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvnat7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran6.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtran7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat1.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrann.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgedi.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat6.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa6.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/baijsolvtrannat7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/centering/centering.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/baij/seq/dgefa7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/fft/fft.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/dummy/matdummy.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/dense/mpi/mmdense.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/cdiagonal/cdiagonal.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/htool/htool.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/composite/mcomposite.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/localref/mlocalref.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/diagonal/diagonal.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/lrc/lrc.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/blockmat/seq/blockmat.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/mffd/mffddef.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/mffd/mfregis.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/mffd/wp.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/mffd/mffd.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/normal/normm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/normal/normmh.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/python/pythonmat.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/dense/mpi/mpidense.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/kaij/kaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/preallocator/matpreallocator.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/mpi/mpiaijsbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/mpi/mmsbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/maij/maij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/dense/seq/dense.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/mpi/sbaijov.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/aijsbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/nest/matnest.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/is/matis.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact10.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact3.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact12.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact11.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact4.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact5.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact6.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/scatter/mscatter.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaij2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact7.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact8.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sell/seq/fdsell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sro.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/mpi/mpisbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact9.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sell/mpi/mmsell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/shell/shellcnv.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/submat/submat.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaij.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/dlregismat.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sbaij/seq/sbaijfact2.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/transpose/transm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/transpose/htransm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/matnull.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/shell/shell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/matproduct.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/matregis.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/matreg.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/bandwidth.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/compressedrow.o
+         CC arch-polaris-cuda-opt/obj/src/mat/matfd/fdmatrix.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/convert.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/freespace.o
+      CUDAC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/cupm/cuda/sfcupm.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/cupm/cuda/sfcupm.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sell/mpi/mpisell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/getcolv.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/axpy.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/matio.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/isltog.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/gcreate.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/matstashspace.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/pheap.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/veccreatematdense.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/zerodiag.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/overlapsplit.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/zerorows.o
+         CC arch-polaris-cuda-opt/obj/src/mat/impls/sell/seq/sell.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/multequal.o
+         CC arch-polaris-cuda-opt/obj/src/mat/utils/matstash.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/dualspace/impls/refined/dualspacerefined.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/dualspace/impls/simple/dspacesimple.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/dualspace/impls/sum/dualspacesum.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/dualspace/interface/dualspace.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/dualspace/impls/lagrange/dspacelagrange.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fe/impls/composite/fecomposite.o
+         CC arch-polaris-cuda-opt/obj/src/mat/interface/matrix.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fe/impls/vector/fevector.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fe/interface/fegeom.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fe/impls/basic/febasic.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fv/interface/fv.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/fe/interface/fe.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/sell/mpi/mpicuda/mpisellcuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/sell/mpi/mpicuda/mpisellcuda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/interface/dtprob.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/interface/dtaltv.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/interface/dt.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/interface/dtds.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/point/spacepoint.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/poly/spacepoly.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/ptrimmed/spaceptrimmed.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/interface/dtweakform.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/sum/spacesum.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/wxy/spacewxy.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/interface/space.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/sell/seq/seqcuda/sellcuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/sell/seq/seqcuda/sellcuda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/subspace/spacesubspace.o
+         CC arch-polaris-cuda-opt/obj/src/dm/dt/space/impls/tensor/spacetensor.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/interface/dlregisdmfield.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/impls/shell/dmfieldshell.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/interface/dmfieldregi.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/impls/da/dmfieldda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/interface/dmfield.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/composite/packm.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/da1.o
+         CC arch-polaris-cuda-opt/obj/src/vec/is/sf/impls/basic/sfpack.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/da.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/composite/pack.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dacorn.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/da2.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dacreate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dadestroy.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dadd.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dadist.o
+         CC arch-polaris-cuda-opt/obj/src/dm/field/impls/ds/dmfieldds.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dageometry.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/daghost.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dagetarray.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dagtol.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dagetelem.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dagtona.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/daindex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/daltol.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dapf.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dapreallocate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dalocal.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dareg.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dascatter.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/daview.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/da3.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dasub.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/gr1.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/dainterp.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/gr2.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/grglvis.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/network/networkmonitor.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/network/networkcreate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/grvtk.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/forest/forest.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/patch/patchcreate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/network/networkview.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/patch/patch.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexadapt.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexcgns.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexceed.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexcoarsen.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexcheckinterface.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexdd.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/da/fdda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexegads.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexexodusii.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexextrude.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/network/network.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexfvm.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexgenerate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexfluent.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexdistribute.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexglvis.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexindices.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpicusparse/mpiaijcusparse.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/aij/mpi/mpicusparse/mpiaijcusparse.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexlocatecache.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/dense/mpi/cupm/cuda/matmpidensecuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/dense/mpi/cupm/cuda/matmpidensecuda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexnatural.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexmetric.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/diagonal/cupm/cuda/matdiagonalcuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/diagonal/cupm/cuda/matdiagonalcuda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexinterpolate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexply.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexgeometry.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexpoint.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexcreate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexrefine.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexproject.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexgmsh.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexpreallocate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexpartition.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexreorder.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexorient.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexsection.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexvtk.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/pointqueue.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/filter/plextrfilter.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/1d/plexref1d.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/extrude/plextrcohesive.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/extrude/plextrextrude.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/alfeld/plexrefalfeld.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexfem.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexvtu.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/dense/seq/cupm/cuda/matseqdensecuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/dense/seq/cupm/cuda/matseqdensecuda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexsfc.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/tobox/plexreftobox.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/regular/plexrefregular.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/product/product.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/tosimplex/plexreftosimplex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/bl/plexrefbl.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/product/productutils.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/sliced/sliced.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/redundant/dmredundant.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/shell/dmshell.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stagintern.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stag1d.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stag.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stagda.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/impls/refine/sbr/plexrefsbr.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stagstencil.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stagutils.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/transform/interface/plextransform.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/data_ex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/data_bucket.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stag2d.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plexsubmesh.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmfebasis.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmpic_sort.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmpic_da.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmpic_plex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarm_migrate.o
+In file included from /home/sarthaksharma/antigravity/petsc-swarm-device/include/petscsys.h:1354,
+                 from /home/sarthaksharma/antigravity/petsc-swarm-device/include/petscsf.h:6,
+                 from /home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:1:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c: In function ‘DMSwarmMigrate_Push_Basic’:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:48:13: warning: ‘de’ may be used uninitialized [-Wmaybe-uninitialized]
+   48 |   PetscCall(DMSwarmDataExTopologyInitialize(de));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/include/petscerror.h:558:28: note: in definition of macro ‘PetscCall’
+  558 |       ierr_petsc_call_q_ = __VA_ARGS__; \
+      |                            ^~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:34:17: note: ‘de’ was declared here
+   34 |   DMSwarmDataEx de;
+      |                 ^~
+In function ‘DMSwarmMigrate_DMNeighborScatter’,
+    inlined from ‘DMSwarmMigrate_CellDMScatter’ at /home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:430:5:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:166:15: warning: ‘de’ may be used uninitialized [-Wmaybe-uninitialized]
+  166 |     PetscCall(DMSwarmDataExTopologyInitialize(de));
+      |               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/include/petscerror.h:558:28: note: in definition of macro ‘PetscCall’
+  558 |       ierr_petsc_call_q_ = __VA_ARGS__; \
+      |                            ^~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c: In function ‘DMSwarmMigrate_CellDMScatter’:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:138:22: note: ‘de’ was declared here
+  138 |   DMSwarmDataEx      de;
+      |                      ^~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c: In function ‘DMSwarmMigrate_GlobalToLocal_Basic’:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:614:13: warning: ‘de’ may be used uninitialized [-Wmaybe-uninitialized]
+  614 |   PetscCall(DMSwarmDataExTopologyInitialize(de));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/include/petscerror.h:558:28: note: in definition of macro ‘PetscCall’
+  558 |       ierr_petsc_call_q_ = __VA_ARGS__; \
+      |                            ^~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:601:17: note: ‘de’ was declared here
+  601 |   DMSwarmDataEx de;
+      |                 ^~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c: In function ‘DMSwarmCollect_DMDABoundingBox’:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:729:13: warning: ‘de’ may be used uninitialized [-Wmaybe-uninitialized]
+  729 |   PetscCall(DMSwarmDataExTopologyInitialize(de));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/include/petscerror.h:558:28: note: in definition of macro ‘PetscCall’
+  558 |       ierr_petsc_call_q_ = __VA_ARGS__; \
+      |                            ^~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:673:22: note: ‘de’ was declared here
+  673 |   DMSwarmDataEx      de;
+      |                      ^~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c: In function ‘DMSwarmCollect_General’:
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:864:13: warning: ‘de’ may be used uninitialized [-Wmaybe-uninitialized]
+  864 |   PetscCall(DMSwarmDataExTopologyInitialize(de));
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/include/petscerror.h:558:28: note: in definition of macro ‘PetscCall’
+  558 |       ierr_petsc_call_q_ = __VA_ARGS__; \
+      |                            ^~~~~~~~~~~
+/home/sarthaksharma/antigravity/petsc-swarm-device/src/dm/impls/swarm/swarm_migrate.c:828:17: note: ‘de’ was declared here
+  828 |   DMSwarmDataEx de;
+      |                 ^~
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/plex/plextree.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmceed.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmpic_view.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dlregisdmdm.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmgenerate.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarmpic.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmglvis.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmgeommodel.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmget.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmregall.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmcoordinates.o
+         CC arch-polaris-cuda-opt/obj/src/dm/label/impls/ephemeral/dmlabeleph.o
+         CC arch-polaris-cuda-opt/obj/src/dm/label/impls/ephemeral/plex/dmlabelephplex.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/chaco/partchaco.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmperiodicity.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dmi.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/gather/partgather.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/swarm.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/matpart/partmatpart.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/parmetis/partparmetis.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/ptscotch/partptscotch.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/shell/partshell.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/interface/partitioner.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/interface/partitionerreg.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/simple/partsimple.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stagmulti.o
+         CC arch-polaris-cuda-opt/obj/src/dm/partitioner/impls/multistage/mspart.o
+         CC arch-polaris-cuda-opt/obj/src/dm/impls/stag/stag3d.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/guess/impls/fischer/fischer.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgs/bcgs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/guess/impls/pod/pod.o
+         CC arch-polaris-cuda-opt/obj/src/dm/label/dmlabel.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgs/fbcgs/fbcgs.o
+        CXX arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/dense/cd_cupm/cd_cupm.o
+        CXX arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/blas_cyclic/cupm/blas_cyclic_cupm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgs/fbcgsr/fbcgsr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgs/pipebcgs/pipebcgs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgs/qmrcgs/qmrcgs.o
+         CC arch-polaris-cuda-opt/obj/src/dm/interface/dm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/cgeig.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bicg/bicg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/cgls.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/cgtype.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/bcgsl/bcgsl.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/groppcg/groppcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/cgne/cgne.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/pipecg/pipecg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/nash/nash.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/cg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/gltr/gltr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/pipecgrr/pipecgrr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/stcg/stcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/pipeprcg/pipeprcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/pipecg2/pipecg2.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cheby/betas.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cgs/cgs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cg/pipelcg/pipelcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cr/cr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cr/pipecr/pipecr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/fcg/fcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gcr/gcr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/fcg/pipefcg/pipefcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gcr/pipegcr/pipegcr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/cheby/cheby.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/agmres/agmresleja.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/borthog.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/fetidp/fetidp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/agmres/agmresdeflation.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/borthog2.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/fgmres/modpcf.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/agmres/agmresorthog.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/gmpre.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/fgmres/fgmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/agmres/agmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/gmres2.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/gmreig.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/dgmres/dgmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/gmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/pgmres/pgmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/lgmres/lgmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/ibcgs/ibcgs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/gmres/pipefgmres/pipefgmres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/lcd/lcd.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/python/pythonksp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/preonly/preonly.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/idr/idr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/lsqr/lsqr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/rich/richscale.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/qcg/qcg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/symmlq/symmlq.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/rich/rich.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/tcqmr/tcqmr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/tsirm/tsirm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/tfqmr/tfqmr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/impls/minres/minres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/dlregisksp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/dmksp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/eige.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/iguess.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/itcreate.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/itregis.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/itres.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/itcl.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/xmon.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/kspmatregi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/iterativ.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/bfgs/bfgs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/dense/cd_utils.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/brdn/badbrdn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/brdn/brdn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/interface/itfunc.o
+      CUDAC arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/seqcusparse/aijcusparse.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/mat/impls/aij/seq/seqcusparse/aijcusparse.o
+      CUDAC arch-polaris-cuda-opt/obj/src/dm/impls/plex/cupm/cuda/plexlocatecachecuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/dm/impls/plex/cupm/cuda/plexlocatecachecuda.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/dfp/dfp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/diagbrdn/diagbrdn.o
+      CUDAC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmfebasiscuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmfebasiscuda.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/lmbasis.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/blas_cyclic/blas_cyclic.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/lmvmimpl.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/lmproducts.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/dm/dmproject.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/lmvmutils.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/rescale/symbrdnrescale.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/sr1/sr1.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/symbrdn/symbadbrdn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/dense/denseqn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcnullspace.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/schurm/schurm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/ksp/utils/lmvm/symbrdn/symbrdn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcscalingbasic.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/cp/cp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/composite/composite.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcfetidp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/asm/asm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/eisens/eisen.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/cholesky/cholesky.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcgraph.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/deflation/deflation.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/factimpl.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bjacobi/bjacobi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/deflation/deflationspace.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/icc/icc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/factor.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/ilu/ilu.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/lu/lu.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/factor/qr/qr.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/galerkin/galerkin.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gamg/util.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gamg/geo.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/hypre/hypre.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gamg/classical.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/hmg/hmg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/jacobi/jacobi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/is/nn/nn.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/is/pcis.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gamg/gamg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcschurs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gasm/gasm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/kaczmarz/kaczmarz.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/ksp/pcksp.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/lmvm/lmvmpc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mat/pcmat.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/lsc/lsc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/fmg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/mgfunc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/smg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/mgadapt.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/gdsw.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/none/none.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/python/pythonpc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/gamg/agg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/redundant/redundant.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/pbjacobi/pbjacobi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/shell/shellpc.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/redistribute/redistribute.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/spai/ispai.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mpi/pcmpi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/sor/sor.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/svd/svd.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/fieldsplit/fieldsplit.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/bitmask.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/telescope/telescope_coarsedm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/mg/mg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/tfs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/telescope/telescope.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/comm.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/ivec.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/gs.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/telescope/telescope_dmda.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/xxt.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/vpbjacobi/vpbjacobi.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/interface/pcregis.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/interface/pcset.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/tfs/xyt.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/interface/precon.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/al/al.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/composite/snescomposite.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/wb/wb.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/fas/fasgalerkin.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/fas/fas.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/fas/fasfunc.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ksponly/ksponly.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/gs/gssecant.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/gs/snesgs.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/nasm/aspin.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ls/ls.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ms/ms.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/multiblock/multiblock.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ngmres/anderson.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ncg/snesncg.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/bddc/bddcprivate.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ngmres/ngmresfunc.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/nasm/nasm.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/python/pythonsnes.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ngmres/snesngmres.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/patch/snespatch.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/shell/snesshell.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/ntrdc/ntrdc.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/richardson/snesrichardson.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/qn/qn.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/dlregissnes.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/noise/snesdnest.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/vi/ss/viss.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/vi/vi.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/vi/rs/virs.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/noise/snesmfj2.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/noise/snesnoise.o
+         CC arch-polaris-cuda-opt/obj/src/snes/impls/tr/tr.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snesj.o
+         CC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/patch/pcpatch.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snesj2.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snesob.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snespc.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snesregi.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/bisection/linesearchbisection.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/none/linesearchnone.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snesut.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/cp/linesearchcp.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/nleqerr/linesearchnleqerr.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/bt/linesearchbt.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/shell/linesearchshell.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/interface/linesearchregi.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/impls/secant/linesearchsecant.o
+         CC arch-polaris-cuda-opt/obj/src/snes/mf/snesmfj.o
+         CC arch-polaris-cuda-opt/obj/src/snes/linesearch/interface/linesearch.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dmlocalsnes.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/convest.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dmdasnes.o
+         CC arch-polaris-cuda-opt/obj/src/snes/interface/snes.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/basic/adaptbasic.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/cfl/adaptcfl.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dmsnes.o
+      CUDAC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmsortcuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmsortcuda.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/history/adapthist.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/dsp/adaptdsp.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dm/dminterpolatesnes.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/glee/adaptglee.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dm/dmadapt.o
+      CUDAC arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmdatabucketcuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/dm/impls/swarm/cupm/cuda/dmswarmdatabucketcuda.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/impls/none/adaptnone.o
+         CC arch-polaris-cuda-opt/obj/src/ts/characteristic/interface/mocregis.o
+         CC arch-polaris-cuda-opt/obj/src/ts/characteristic/interface/slregis.o
+         CC arch-polaris-cuda-opt/obj/src/ts/characteristic/impls/da/slda.o
+         CC arch-polaris-cuda-opt/obj/src/snes/utils/dmplexsnes.o
+         CC arch-polaris-cuda-opt/obj/src/ts/adapt/interface/tsadapt.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/explicit/euler/euler.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/eimex/eimex.o
+         CC arch-polaris-cuda-opt/obj/src/ts/event/tsevent.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/bdf/bdf.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/arkimex/fsarkimex.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/explicit/ssp/ssp.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/explicit/rk/mrk.o
+         CC arch-polaris-cuda-opt/obj/src/ts/characteristic/interface/characteristic.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/alpha/alpha1.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/discgrad/tsdiscgrad.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/alpha/alpha2.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/glle/glleadapt.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/explicit/rk/rk.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/arkimex/arkimex.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/glee/glee.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/python/pythonts.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/mimex/mimex.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/pseudo/posindep.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/irk/irk.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/dlregists.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tscreate.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/symplectic/basicsymplectic/basicsymplectic.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tseig.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tshistory.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/theta/theta.o
+      CUDAC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/pbjacobi/cuda/pbjacobi_cuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/ksp/pc/impls/pbjacobi/cuda/pbjacobi_cuda.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tsreg.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/sensitivity/tssen.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/multirate/mprk.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tsregall.o
+      CUDAC arch-polaris-cuda-opt/obj/src/ksp/pc/impls/vpbjacobi/cuda/vpbjacobi_cuda.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/ksp/pc/impls/vpbjacobi/cuda/vpbjacobi_cuda.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/rosw/rosw.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tsrhssplit.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/impls/basic/trajbasic.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/impls/singlefile/singlefile.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/impls/visualization/trajvisualization.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/utils/reconstruct.o
+         CC arch-polaris-cuda-opt/obj/src/ts/impls/implicit/glle/glle.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/tsmon.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmdats.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmnetworkts.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmlocalts.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/interface/traj.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmplexts.o
+         CC arch-polaris-cuda-opt/obj/src/ts/trajectory/impls/memory/trajmemory.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/blmvm/blmvm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bnk/bnls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bnk/bntl.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/tsconvest.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmts.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bnk/bntr.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bqnk/bqnkls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bqnk/bqnktr.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bqnk/bqnktl.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bncg/bncg.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bqnk/bqnk.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bqnls/bqnls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/complementarity/impls/ssls/ssls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/complementarity/impls/ssls/ssfls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/bnk/bnk.o
+         CC arch-polaris-cuda-opt/obj/src/ts/interface/ts.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/impls/tron/tron.o
+         CC arch-polaris-cuda-opt/obj/src/tao/complementarity/impls/ssls/ssils.o
+         CC arch-polaris-cuda-opt/obj/src/tao/bound/utils/isutil.o
+         CC arch-polaris-cuda-opt/obj/src/tao/complementarity/impls/asls/asfls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/complementarity/impls/asls/asils.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/dlregistao.o
+         CC arch-polaris-cuda-opt/obj/src/tao/constrained/impls/almm/almmutils.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/fdiff.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/taosolver_bounds.o
+         CC arch-polaris-cuda-opt/obj/src/tao/constrained/impls/admm/admm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/taosolver_fg.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/taosolverregi.o
+         CC arch-polaris-cuda-opt/obj/src/tao/constrained/impls/almm/almm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/leastsquares/impls/pounders/gqt.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/taosolver_hj.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/impls/gpcglinesearch/gpcglinesearch.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/impls/armijo/armijo.o
+         CC arch-polaris-cuda-opt/obj/src/tao/leastsquares/impls/brgn/brgn.o
+         CC arch-polaris-cuda-opt/obj/src/tao/constrained/impls/ipm/ipm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/impls/unit/unit.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/impls/morethuente/morethuente.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/interface/dlregis_taolinesearch.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/impls/owarmijo/owarmijo.o
+         CC arch-polaris-cuda-opt/obj/src/tao/matrix/adamat.o
+         CC arch-polaris-cuda-opt/obj/src/tao/interface/taosolver.o
+         CC arch-polaris-cuda-opt/obj/src/tao/python/pythontao.o
+         CC arch-polaris-cuda-opt/obj/src/tao/matrix/submatfree.o
+         CC arch-polaris-cuda-opt/obj/src/tao/linesearch/interface/taolinesearch.o
+         CC arch-polaris-cuda-opt/obj/src/tao/shell/taoshell.o
+         CC arch-polaris-cuda-opt/obj/src/tao/snes/taosnes.o
+         CC arch-polaris-cuda-opt/obj/src/tao/constrained/impls/ipm/pdipm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/halfl2squared/taotermhalfl2squared.o
+         CC arch-polaris-cuda-opt/obj/src/tao/quadratic/impls/gpcg/gpcg.o
+         CC arch-polaris-cuda-opt/obj/src/tao/quadratic/impls/bqpip/bqpip.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/callbacks/taotermcallbacks.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/quadratic/taotermquadratic.o
+         CC arch-polaris-cuda-opt/obj/src/tao/pde_constrained/impls/lcl/lcl.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/l1/taoterml1.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/shell/taotermshell.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/interface/taotermregi.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/utils/taotermelementwise.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/utils/taotermfdiff.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/utils/taotermutils.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/cg/taocg.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/lmvm/lmvm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/neldermead/neldermead.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/utils/taotermmapping.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/impls/sum/taotermsum.o
+         CC arch-polaris-cuda-opt/obj/src/tao/term/interface/taoterm.o
+         CC arch-polaris-cuda-opt/obj/src/tao/leastsquares/impls/pounders/pounders.o
+         CC arch-polaris-cuda-opt/obj/src/tao/util/softthreshold.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/owlqn/owlqn.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/nls/nls.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/ntr/ntr.o
+         CC arch-polaris-cuda-opt/obj/src/tao/util/tao_util.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/ntl/ntl.o
+         CC arch-polaris-cuda-opt/obj/src/ml/da/impls/ensemble/daensemble.o
+         CC arch-polaris-cuda-opt/obj/src/ts/utils/dmplexlandau/plexland.o
+         CC arch-polaris-cuda-opt/obj/src/tao/unconstrained/impls/bmrm/bmrm.o
+         CC arch-polaris-cuda-opt/obj/src/ml/regressor/interface/dlregisregressor.o
+         CC arch-polaris-cuda-opt/obj/src/ml/da/impls/ensemble/letkf/letkf_obs_scatter.o
+         CC arch-polaris-cuda-opt/obj/src/ml/da/interface/petscda.o
+         CC arch-polaris-cuda-opt/obj/src/ml/regressor/interface/regressorregi.o
+         CC arch-polaris-cuda-opt/obj/src/ml/da/impls/ensemble/letkf/dalocalizationletkf.o
+         CC arch-polaris-cuda-opt/obj/src/ml/regressor/interface/regressor.o
+         CC arch-polaris-cuda-opt/obj/src/ml/regressor/impls/linear/linear.o
+         CC arch-polaris-cuda-opt/obj/src/ml/da/impls/ensemble/letkf/letkfilter.o
+      CUDAC arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/cupm/cuda/vecseqcupm.o
+  CUDAC.dep arch-polaris-cuda-opt/obj/src/vec/vec/impls/seq/cupm/cuda/vecseqcupm.o
+    CLINKER arch-polaris-cuda-opt/lib/libpetsc.so.3.025.4
+=========================================
+Now to check if the libraries are working do:
+make PETSC_DIR=/home/sarthaksharma/antigravity/petsc-swarm-device PETSC_ARCH=arch-polaris-cuda-opt check
+=========================================
+nvcc -o ex14cu.o -c -I/opt/cray/pe/mpich/9.1.0/ofi/gnu/12.3/include  -ccbin CC -std=c++20 -Xcompiler -fPIC -Xcompiler -fvisibility=hidden -O3 -gencode arch=compute_80,code=sm_80      --compiler-options="-I/home/sarthaksharma/antigravity/petsc-swarm-device/include -I/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/include -I/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/include   " ex14cu.cu
+cc -fPIC -Wall -Wwrite-strings -Wno-unknown-pragmas -Wno-lto-type-mismatch -Wno-stringop-overflow -fstack-protector -fvisibility=hidden -O3  -o ex14cu ex14cu.o -Wl,-rpath,/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/lib -L/home/sarthaksharma/antigravity/petsc-swarm-device/arch-polaris-cuda-opt/lib -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64 -Wl,-rpath,/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/math_libs/13.0/lib64 -L/opt/nvidia/hpc_sdk/Linux_x86_64/25.9/cuda/13.0/lib64/stubs -lpetsc -lcudart -lnvtx3interop -lcufft -lcublas -lcusparse -lcusolver -lcurand -lcuda -lnvidia-ml -lX11 -lstdc++ -lquadmath
+/usr/bin/rm -f ex14cu.o
+-rwxr-xr-x 1 sarthaksharma users 51K Dec 20 21:44 /home/sarthaksharma/antigravity/ex14cu
+===SWARM_DEVICE_BUILD_SUCCESS===

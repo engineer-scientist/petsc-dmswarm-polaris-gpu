@@ -1,0 +1,108 @@
+#!/bin/bash
+#PBS -A DD_plasma_physics
+#PBS -q debug-scaling
+#PBS -l select=1:system=polaris
+#PBS -l place=scatter
+#PBS -l walltime=00:07:00
+#PBS -l filesystems=home:eagle
+#PBS -j oe
+#PBS -N agy_ex14cu_ds
+
+cd /home/sarthaksharma/antigravity
+if [ -f /home/sarthaksharma/antigravity/gpu_logs_latest/DONE.txt ]; then exit 0; fi
+
+module swap PrgEnv-nvidia PrgEnv-gnu >/dev/null 2>&1 || true
+module load cuda/13.0 craype-accel-nvidia80 >/dev/null 2>&1 || true
+module unload darshan xalt >/dev/null 2>&1 || true
+
+export OMP_NUM_THREADS=1
+export MPICH_GPU_SUPPORT_ENABLED=1
+
+JOBSHORT="${PBS_JOBID%%.*}"
+OUTDIR="/home/sarthaksharma/antigravity/gpu_logs_${JOBSHORT}"
+mkdir -p "${OUTDIR}"
+ln -sfn "${OUTDIR}" /home/sarthaksharma/antigravity/gpu_logs_latest
+
+{
+  echo "=== Job ${PBS_JOBID} started at $(date -u) on $(hostname) ==="
+  nvidia-smi
+  lscpu | head -n 25
+} > "${OUTDIR}/hardware_info.txt" 2>&1
+
+SUMMARY="${OUTDIR}/summary.csv"
+echo "tag,dim,faces,ranks,backend,nsteps,dt,particles,wall_sec,rc,coor_checksum,vel_checksum" > "${SUMMARY}"
+
+run_case() {
+  local DIM="$1"
+  local FACES="$2"
+  local NP="$3"
+  local BACKEND="$4"
+  local NSTEPS="$5"
+  local DT="$6"
+  local TAG="d${DIM}_f${FACES//,/x}_np${NP}_${BACKEND}"
+  local LOGFILE="${OUTDIR}/${TAG}.log"
+
+  local EXTRA_OPTS="-dm_plex_simplex 0 -dm_plex_hash_location 1"
+  if [ "${NP}" -gt 1 ]; then
+    EXTRA_OPTS="${EXTRA_OPTS} -petscpartitioner_type simple"
+  fi
+
+  local LOG_OPTS="-log_view"
+  if [ "${BACKEND}" = "cuda" ]; then
+    LOG_OPTS="-log_view -log_view_gpu_time"
+  fi
+
+  local T0
+  T0=$(date +%s.%N)
+  timeout 45 mpiexec -n "${NP}" --ppn "${NP}" --depth=8 --cpu-bind depth \
+    ./set_affinity_gpu_polaris.sh ./ex14cu \
+    -dm_plex_dim "${DIM}" \
+    -dm_plex_box_faces "${FACES}" \
+    -nsteps "${NSTEPS}" \
+    -dt "${DT}" \
+    -dm_swarm_backend "${BACKEND}" \
+    ${EXTRA_OPTS} \
+    ${LOG_OPTS} > "${LOGFILE}" 2>&1
+  local RC=$?
+  local T1
+  T1=$(date +%s.%N)
+  local WALL
+  WALL=$(awk "BEGIN{printf \"%.6f\", ${T1} - ${T0}}")
+
+  local NPART COOR_CS VEL_CS
+  NPART=$(grep -E '^[0-9]+ particles after' "${LOGFILE}" | awk '{print $1}' | head -n 1)
+  COOR_CS=$(grep 'checksum' "${LOGFILE}" | sed -n '1p' | awk '{print $2}')
+  VEL_CS=$(grep 'checksum' "${LOGFILE}" | sed -n '2p' | awk '{print $2}')
+  [ -z "${NPART}" ] && NPART="NA"
+  [ -z "${COOR_CS}" ] && COOR_CS="NA"
+  [ -z "${VEL_CS}" ] && VEL_CS="NA"
+
+  echo "${TAG},${DIM},${FACES//,/x},${NP},${BACKEND},${NSTEPS},${DT},${NPART},${WALL},${RC},${COOR_CS},${VEL_CS}" >> "${SUMMARY}"
+  echo "[$(date -u +%H:%M:%S)] DONE ${TAG} particles=${NPART} wall=${WALL}s rc=${RC}"
+}
+
+# Warmup GPU context (untimed)
+mpiexec -n 4 --ppn 4 --depth=8 --cpu-bind depth ./set_affinity_gpu_polaris.sh \
+  ./ex14cu -dm_plex_dim 2 -dm_plex_simplex 0 -dm_plex_box_faces 16,16 -nsteps 2 -dt 0.01 \
+  -petscpartitioner_type simple -dm_plex_hash_location 1 -dm_swarm_backend cuda >/dev/null 2>&1 || true
+
+# 1) 2D Quad Mesh Particle Sweep: 2,304 -> 9,437,184 particles (20 steps, dt=0.005)
+for M in 16 32 64 128 256 512 1024; do
+  run_case 2 "${M},${M}" 1 cuda 20 0.005
+  run_case 2 "${M},${M}" 1 host 20 0.005
+  run_case 2 "${M},${M}" 4 cuda 20 0.005
+  run_case 2 "${M},${M}" 4 host 20 0.005
+done
+
+# 2) 3D Hex Mesh High-Particle Sweep: 13,824 -> 27,000,000 particles (20 steps, dt=0.005)
+for K in 8 16 32 50 80 100; do
+  run_case 3 "${K},${K},${K}" 1 cuda 20 0.005
+  run_case 3 "${K},${K},${K}" 4 cuda 20 0.005
+  if [ "${K}" -le 80 ]; then
+    run_case 3 "${K},${K},${K}" 1 host 20 0.005
+    run_case 3 "${K},${K},${K}" 4 host 20 0.005
+  fi
+done
+
+echo "=== ALL_BENCHMARKS_COMPLETE at $(date -u) ===" | tee -a "${OUTDIR}/DONE.txt"
+qstat -u sarthaksharma 2>/dev/null | awk "/agy_ex14c/ && \$10==\"Q\" {print \$1}" | xargs -r qdel >/dev/null 2>&1 || true

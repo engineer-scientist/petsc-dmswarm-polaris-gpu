@@ -1,0 +1,8 @@
+PETSC_DIR = /home/sarthaksharma/antigravity/petsc-swarm-device
+PETSC_ARCH = arch-polaris-cuda-opt
+include ${PETSC_DIR}/lib/petsc/conf/variables
+include ${PETSC_DIR}/lib/petsc/conf/rules
+
+ex14cu: ex14cu.o
+	-${CLINKER} -o ex14cu ex14cu.o ${PETSC_DM_LIB}
+	${RM} ex14cu.o

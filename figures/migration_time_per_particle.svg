@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 490" width="820" height="490" style="font-family: Segoe UI, Arial, sans-serif; background: #ffffff;">
+<rect x="0" y="0" width="820" height="490" fill="#ffffff" rx="8" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="410.0" y="28" text-anchor="middle" font-size="16.5" font-weight="700" fill="#0f172a">DMSwarmMigrate Cost per Particle-Step vs. Particle Count (ALCF Polaris)</text>
+<text x="410.0" y="48" text-anchor="middle" font-size="12" fill="#475569">PETSc jpusztay/feature-swarm-device (ex14cu.cu, 20 steps, lower is faster; 1 CPU @ 884k >2,487 ns timeout)</text>
+<line x1="108.7" y1="86" x2="108.7" y2="424" stroke="#e2e8f0" stroke-dasharray="4,4" stroke-width="1"/>
+<text x="108.7" y="444" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">2,304</text>
+<text x="108.7" y="459" text-anchor="middle" font-size="10" fill="#64748b">(2D 16²)</text>
+<line x1="302.1" y1="86" x2="302.1" y2="424" stroke="#e2e8f0" stroke-dasharray="4,4" stroke-width="1"/>
+<text x="302.1" y="444" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">13,824</text>
+<text x="302.1" y="459" text-anchor="middle" font-size="10" fill="#64748b">(3D 8³)</text>
+<line x1="526.6" y1="86" x2="526.6" y2="424" stroke="#e2e8f0" stroke-dasharray="4,4" stroke-width="1"/>
+<text x="526.6" y="444" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">110,592</text>
+<text x="526.6" y="459" text-anchor="middle" font-size="10" fill="#64748b">(3D 16³)</text>
+<line x1="751.1" y1="86" x2="751.1" y2="424" stroke="#e2e8f0" stroke-dasharray="4,4" stroke-width="1"/>
+<text x="751.1" y="444" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1e293b">884,736</text>
+<text x="751.1" y="459" text-anchor="middle" font-size="10" fill="#64748b">(3D 32³)</text>
+<line x1="82" y1="424.0" x2="784" y2="424.0" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="428.0" text-anchor="end" font-size="11" fill="#334155">20</text>
+<line x1="82" y1="377.2" x2="784" y2="377.2" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="381.2" text-anchor="end" font-size="11" fill="#334155">50</text>
+<line x1="82" y1="341.8" x2="784" y2="341.8" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="72" y="345.8" text-anchor="end" font-size="11" fill="#334155">100</text>
+<line x1="82" y1="306.4" x2="784" y2="306.4" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="310.4" text-anchor="end" font-size="11" fill="#334155">200</text>
+<line x1="82" y1="259.7" x2="784" y2="259.7" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="263.7" text-anchor="end" font-size="11" fill="#334155">500</text>
+<line x1="82" y1="224.3" x2="784" y2="224.3" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="72" y="228.3" text-anchor="end" font-size="11" fill="#334155">1,000</text>
+<line x1="82" y1="188.9" x2="784" y2="188.9" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="192.9" text-anchor="end" font-size="11" fill="#334155">2,000</text>
+<line x1="82" y1="142.1" x2="784" y2="142.1" stroke="#f1f5f9" stroke-width="0.9"/>
+<text x="72" y="146.1" text-anchor="end" font-size="11" fill="#334155">5,000</text>
+<line x1="82" y1="106.7" x2="784" y2="106.7" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="72" y="110.7" text-anchor="end" font-size="11" fill="#334155">10,000</text>
+<rect x="82" y="86" width="702" height="338" fill="none" stroke="#475569" stroke-width="1.3"/>
+<text x="433.0" y="480" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a">Total Number of Particles (N_p)</text>
+<text x="20" y="255.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#0f172a" transform="rotate(-90 20 255.0)">Migration Time per Particle-Step (ns, log scale)</text>
+<polyline points="108.7,248.9 302.1,193.7 526.6,178.8 751.1,177.8" fill="none" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="6,4"/>
+<circle cx="108.7" cy="248.9" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="108.7" y="238.9" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">617</text>
+<circle cx="302.1" cy="193.7" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="302.1" y="183.7" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">1821</text>
+<circle cx="526.6" cy="178.8" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526.6" y="168.8" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">2437</text>
+<circle cx="751.1" cy="177.8" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+<text x="751.1" y="167.8" text-anchor="middle" font-size="10" font-weight="600" fill="#dc2626">2487</text>
+<polyline points="108.7,288.4 302.1,254.8 526.6,236.5 751.1,212.9" fill="none" stroke="#ea580c" stroke-width="2.6" stroke-dasharray="3,3"/>
+<circle cx="108.7" cy="288.4" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="108.7" y="303.4" text-anchor="middle" font-size="10" font-weight="600" fill="#ea580c">285</text>
+<circle cx="302.1" cy="254.8" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="302.1" y="244.8" text-anchor="middle" font-size="10" font-weight="600" fill="#ea580c">549</text>
+<circle cx="526.6" cy="236.5" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526.6" y="226.5" text-anchor="middle" font-size="10" font-weight="600" fill="#ea580c">787</text>
+<circle cx="751.1" cy="212.9" r="4.5" fill="#ea580c" stroke="#ffffff" stroke-width="1.5"/>
+<text x="751.1" y="202.9" text-anchor="middle" font-size="10" font-weight="600" fill="#ea580c">1249</text>
+<polyline points="108.7,291.3 302.1,349.3 526.6,365.8 751.1,360.2" fill="none" stroke="#2563eb" stroke-width="2.6"/>
+<circle cx="108.7" cy="291.3" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="108.7" y="281.3" text-anchor="middle" font-size="10" font-weight="600" fill="#2563eb">269</text>
+<circle cx="302.1" cy="349.3" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="302.1" y="364.3" text-anchor="middle" font-size="10" font-weight="600" fill="#2563eb">86.4</text>
+<circle cx="526.6" cy="365.8" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526.6" y="380.8" text-anchor="middle" font-size="10" font-weight="600" fill="#2563eb">62.5</text>
+<circle cx="751.1" cy="360.2" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+<text x="751.1" y="350.2" text-anchor="middle" font-size="10" font-weight="600" fill="#2563eb">69.8</text>
+<polyline points="108.7,117.4 302.1,204.8 526.6,307.1 751.1,387.7" fill="none" stroke="#059669" stroke-width="2.6"/>
+<circle cx="108.7" cy="117.4" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="108.7" y="108.4" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">8104</text>
+<circle cx="302.1" cy="204.8" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="302.1" y="194.8" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">1463</text>
+<circle cx="526.6" cy="307.1" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="526.6" y="297.1" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">197</text>
+<circle cx="751.1" cy="387.7" r="4.5" fill="#059669" stroke="#ffffff" stroke-width="1.5"/>
+<text x="751.1" y="402.7" text-anchor="middle" font-size="10" font-weight="600" fill="#059669">40.7</text>
+<line x1="90" y1="67" x2="112" y2="67" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="6,4"/>
+<circle cx="101" cy="67" r="3.6" fill="#dc2626"/>
+<text x="117" y="71" font-size="10.6" font-weight="600" fill="#1e293b">1 CPU rank (host backend)</text>
+<line x1="272" y1="67" x2="294" y2="67" stroke="#ea580c" stroke-width="2.6" stroke-dasharray="3,3"/>
+<circle cx="283" cy="67" r="3.6" fill="#ea580c"/>
+<text x="299" y="71" font-size="10.6" font-weight="600" fill="#1e293b">4 CPU ranks (host backend)</text>
+<line x1="454" y1="67" x2="476" y2="67" stroke="#2563eb" stroke-width="2.6"/>
+<circle cx="465" cy="67" r="3.6" fill="#2563eb"/>
+<text x="481" y="71" font-size="10.6" font-weight="600" fill="#1e293b">1 NVIDIA A100 GPU (cuda)</text>
+<line x1="630" y1="67" x2="652" y2="67" stroke="#059669" stroke-width="2.6"/>
+<circle cx="641" cy="67" r="3.6" fill="#059669"/>
+<text x="657" y="71" font-size="10.6" font-weight="600" fill="#1e293b">4 NVIDIA A100 GPUs (1 node)</text>
+</svg>

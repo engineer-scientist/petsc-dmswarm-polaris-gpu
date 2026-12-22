@@ -1,0 +1,22 @@
+[0]PETSC ERROR: --------------------- Error Message --------------------------------------------------------------
+[0]PETSC ERROR: PETSc has generated inconsistent data
+[0]PETSC ERROR: Step 3: 5 of 589824 particles were lost in the migration
+[0]PETSC ERROR: See https://petsc.org/release/faq/ for trouble shooting.
+[0]PETSC ERROR: PETSc Development Git Revision: 96fc74a1267778e4cc5f45adabf78a854ca077bd Git Date: 2026-10-13 14:28:33 -0400
+[0]PETSC ERROR: ./ex14cu with 1 MPI process(es) and PETSC_ARCH arch-polaris-cuda-opt on x3001c0s7b0n0 by sarthaksharma Sun Dec 20 23:23:40 2026
+[0]PETSC ERROR: Configure options: --with-cc=cc --with-cxx=CC --with-fc=0 --with-cuda=1 --with-cuda-arch=80 --with-debugging=0 COPTFLAGS=-O3 CXXOPTFLAGS=-O3 CUDAOPTFLAGS=-O3 --with-mpiexec=mpiexec
+[0]PETSC ERROR: #1 main() at ex14cu.cu:207
+[0]PETSC ERROR: PETSc Option Table entries:
+[0]PETSC ERROR: -dm_plex_box_faces 256,256 (source: command line)
+[0]PETSC ERROR: -dm_plex_dim 2 (source: command line)
+[0]PETSC ERROR: -dm_plex_hash_location 1 (source: command line)
+[0]PETSC ERROR: -dm_plex_simplex 0 (source: command line)
+[0]PETSC ERROR: -dm_swarm_backend cuda (source: command line)
+[0]PETSC ERROR: -dt 0.005 (source: command line)
+[0]PETSC ERROR: -log_view (source: command line)
+[0]PETSC ERROR: -log_view_gpu_time (source: command line)
+[0]PETSC ERROR: -nsteps 20 (source: command line)
+[0]PETSC ERROR: ----------------End of Error Message -------send entire error message to petsc-maint@mcs.anl.gov----------
+MPICH ERROR [Rank 0] [job id c4fd7ef3-45ed-4efc-92b5-b9ff25889b36] [Sun Dec 20 23:23:42 2026] [x3001c0s7b0n0] - Abort(77) (rank 0 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 77) - process 0
+
+x3001c0s7b0n0.hsn.cm.polaris.alcf.anl.gov: rank 0 exited with code 77
